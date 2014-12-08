@@ -50,7 +50,7 @@ Test your changes against merged code and run unit tests
 
 Command to run unit tests is: 
 
-    mvn test
+    mvn clean verify -Pit
 
 **9. Push and send a pull request**
 
