@@ -15,6 +15,8 @@ Jade is a templating language that can be used to create event markup, styles an
 Jade tutorial can be found from: [http://jade-lang.com/tutorial/](http://jade-lang.com/tutorial/) and language reference from [http://jade-lang.com/reference/](http://jade-lang.com/reference/)
 
 # Template model
+
+All templates have access to following data:
     
     {
       "eventUrl" : "http://event.url", // url of †he event
