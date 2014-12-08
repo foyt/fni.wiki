@@ -16,7 +16,11 @@ Jade tutorial can be found from: [http://jade-lang.com/tutorial/](http://jade-la
 
 # Template model
 
+Templates have access to data provided by the server. If your event needs something that is not available in the default model, feel free to open a feature request about it (see [Contributing](Contributing) for details).
+
 ## Common data
+
+All templates share following data
   
     {
       "eventUrl" : "http://event.url", // url of †he event
@@ -60,6 +64,8 @@ Jade tutorial can be found from: [http://jade-lang.com/tutorial/](http://jade-la
 
 ## Index
 
+Index page has following data besides the common data
+
     {
       "hasSignUpFee" : false, // whether page has signup fee or not
       "signUpFee" : null, // event signUpFee or null if the event is free
@@ -79,6 +85,18 @@ Jade tutorial can be found from: [http://jade-lang.com/tutorial/](http://jade-la
         "PAGEID" : "[CONTENT]"
       }
     }
+
+## Materials 
+
+TODO
+
+## Material
+
+TODO
+
+## Page
+
+TODO
 
 # Template naming
 
