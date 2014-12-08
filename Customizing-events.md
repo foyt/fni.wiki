@@ -54,9 +54,29 @@ All templates have access to following data:
       }]
     }
 
+# Template naming
+
+By default Illusion views use default templates for constructing views (see default templates above). Organizers can override some or all of those defaults simply by creating template with same name to the event.
+
+Default template names are
+ 
+  * common (commonly used mixins)
+  * index-contents (contents for index page)
+  * index-head (styles and scripts for index page)
+  * material-contents (contents for material pages)
+  * material-head (styles and scripts for material pages)
+  * materials-contents (contents for materials view)
+  * materials-head (styles and scripts for materials view)
+  * page-contents (contents for custom pages)
+  * page-head (styles and scripts for custom pages)
+
+Otherwise templates can be named freely.
+
 # Default templates
 
-TODO
+Default templates keep constantly evolving so it would be pointless to include them here but you can easily see them in the git repository:
+
+[https://github.com/foyt/fni/tree/master/webapp/src/main/resources/jade/illusion](https://github.com/foyt/fni/tree/master/webapp/src/main/resources/jade/illusion)
 
 # Examples
 
