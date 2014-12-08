@@ -107,7 +107,14 @@ Index page has following data besides the common data
 
 ## Material
 
-TODO
+    {
+      "materialTitle" : "Example", // material title
+      "materialUrl" : "/materials/1234/illusion/testevent/example", // material url
+      "materialEmbedType" : "IFRAME", // material embed type (IFRAME, SVG or IMG)
+      "locales" : { // view's locales
+        "illusion.eventMaterial.backLink" : "Back"
+      }
+    }
 
 ## Page
 
