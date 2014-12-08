@@ -96,7 +96,10 @@ TODO
 
 ## Page
 
-TODO
+    {
+      "pageTitle" : "Example", // title of the page
+      "pageContent" : "[CONTENTS]" // contents of the page
+    }
 
 # Template naming
 
