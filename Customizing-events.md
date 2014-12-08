@@ -25,7 +25,17 @@ All templates have access to following data:
       "eventDescription" : "description", // event description
       "siteUrl" : "http://www.forgeandillusion.net", // site url (always http://www.forgeandillusion.net in production)
       "contextPath" : "/", // context path (always / in production)
-      "pages" : [ { // List of currently visible pages
+      "user": { // logged user info (available only when user is logged in)
+        "id": 123, // id of user
+        "displayName": "Display Name", // Display name of user (First and last names or <email address>)
+        "firstName": "First", // User's first name
+        "lastName": "Last", // User's last name
+        "participant": { // Information about participant or null if user has not joined event
+          "id": 234, // User participant id
+          "role": "PARTICIPANT", // User role in event (one of INVITED, ORGANIZER, PARTICIPANT, BANNED, PENDING_APPROVAL or WAITING_PAYMENT)
+        }  
+      },
+      "pages" : [{ // List of currently visible pages
         "id" : "12345", // id of page
         "urlName" : "testpage", // page url name
         "url" : "http://event.url/pages/testpage", // page url
