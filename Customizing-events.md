@@ -16,8 +16,8 @@ Jade tutorial can be found from: [http://jade-lang.com/tutorial/](http://jade-la
 
 # Template model
 
-All templates have access to following data:
-    
+## Common data
+  
     {
       "eventUrl" : "http://event.url", // url of †he event
       "eventName" : "Test Event", // name of the event
@@ -55,6 +55,28 @@ All templates have access to following data:
       "locales" : { // Locales 
         "illusion.login" : "Login", // Locale for login (only when user is not logged in)
         "illusion.logout": "Logout" // Locale for logout (only when user is logged in)
+      }
+    }
+
+## Index
+
+    {
+      "hasSignUpFee" : false, // whether page has signup fee or not
+      "signUpFee" : null, // event signUpFee or null if the event is free
+      "joinMode" : "OPEN", // event join mode (one of OPEN, APPROVE or INVITE_ONLY)
+      "ref" : null, // "inv" if user has ended up to the page from invitation email
+      "locales" : { // view locales 
+        "illusion.event.requestToJoinButton" : "Request Permission",
+        "illusion.event.shareOnFacebook" : "Share link on Facebook",
+        "illusion.event.joinInfoFree" : "Joining is free",
+        "illusion.event.joinInfoPrice" : "Sign Up fee for this group is {0}",
+        "illusion.event.shareOnTwitter" : "Share link on Twitter",
+        "illusion.event.shareOnGooglePlus" : "Share link on Google+",
+        "illusion.event.joinButton" : "Sign Up Now"
+      },
+      "indexText": "[CONTENT]", // contents for index page (does not exist when INDEX_INCLUDE_ALL_PAGES is set to 1 in event settings)
+      "pageContents" : { // contents for all pages (only when INDEX_INCLUDE_ALL_PAGES is set to 1 in event settings)
+        "PAGEID" : "[CONTENT]"
       }
     }
 
