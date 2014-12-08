@@ -142,6 +142,20 @@ Default templates keep constantly evolving so it would be pointless to include t
 
 # Examples
 
+## Hello world
+
+TODO
+
+## Navigation example
+
+TODO
+
+## Changing Colors
+
+TODO
+
+## Adding some scripts
+
 TODO
 
 # Will there be support for any other templates?
