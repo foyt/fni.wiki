@@ -88,7 +88,22 @@ Index page has following data besides the common data
 
 ## Materials 
 
-TODO
+    {
+      "materials" : [ { // list of materials
+        "id" : 1234, // id of material
+        "icon" : "document", // material's icon  
+        "title" : "Example", // material's title
+        "viewable" : true, // whether material is viewable on Illusion or should be downloaded
+        "path" : "example", // path to the material
+        "urlName" : "example", // url name of the material
+        "downloadUrl" : "/materials/1234/illusion/testevent/example?download=true", // download url for material
+        "publicity" : "PUBLIC", // material's publicity
+        "type" : "DOCUMENT" // type of material
+      }],
+      "locales" : { // View Locales
+        "illusion.materials.title" : "Materials"
+      }
+    }
 
 ## Material
 
