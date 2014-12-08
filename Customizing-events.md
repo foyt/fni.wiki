@@ -51,7 +51,11 @@ All templates have access to following data:
         "id" : "PAGEID", // id of page
         "path" : "/pagepage", // path to the page 
         "title" : "Page Title" // title of the page
-      }]
+      }],
+      "locales" : { // Locales 
+        "illusion.login" : "Login", // Locale for login (only when user is not logged in)
+        "illusion.logout": "Logout" // Locale for logout (only when user is logged in)
+      }
     }
 
 # Template naming
