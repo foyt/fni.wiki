@@ -1,6 +1,6 @@
 # Customizing Events
 
-With basic knowledge of HTML, CSS, Jade and JavaScript event organizers can customize they way their event looks like.
+With basic knowledge of HTML, CSS, Jade and JavaScript event organizers can customize the way their event look like.
 
 # What can you change?
 
@@ -14,9 +14,33 @@ Jade is a templating language that can be used to create event markup, styles an
 
 Jade tutorial can be found from: [http://jade-lang.com/tutorial/](http://jade-lang.com/tutorial/) and language reference from [http://jade-lang.com/reference/](http://jade-lang.com/reference/)
 
-# Will there be support for any other templates?
-
-Sure, why not, just add a feature request for your favorite template language and i just might add it some day or better yet, add the support your by your self and create a pull request so i can be pulled to the application it self. (see [Contributing](Contributing) for details)
+# Template model
+    
+    {
+      "eventUrl" : "http://event.url", // url of †he event
+      "eventName" : "Test Event", // name of the event
+      "currentPageId" : "12345",  // id of current page
+      "eventDescription" : "description", // event description
+      "siteUrl" : "http://www.forgeandillusion.net", // site url (always http://www.forgeandillusion.net in production)
+      "contextPath" : "/", // context path (always / in production)
+      "pages" : [ { // List of currently visible pages
+        "id" : "12345", // id of page
+        "urlName" : "testpage", // page url name
+        "url" : "http://event.url/pages/testpage", // page url
+        "title" : "Test Page", // page title
+        "type" : "PAGE", // type of page (one of INDEX, PAGE or MATERIALS)
+      }],
+      "breadcrumbs" : [ { // current page breadcrumbs
+        "type" : "ENVIRONMENT", // breadcrumb type (either ENVIRONMENT or EVENT depending on whether breadcrumb is inside event or not)
+        "url" : "http://www.forgeandillusion.net", // breadcrumb url
+        "text" : "Forge & Illusion" // breadcrumb text
+      }],
+      "adminPages" : [{ // admin pages (only when user with permissions to administrate event is logged in)
+        "id" : "PAGEID", // id of page
+        "path" : "/pagepage", // path to the page 
+        "title" : "Page Title" // title of the page
+      }]
+    }
 
 # Default templates
 
@@ -25,3 +49,7 @@ TODO
 # Examples
 
 TODO
+
+# Will there be support for any other templates?
+
+Sure, why not, just add a feature request for your favorite template language and i just might add it some day or better yet, add the support your by your self and create a pull request so i can be pulled to the application it self. (see [Contributing](Contributing) for details)
