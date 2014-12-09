@@ -151,7 +151,13 @@ Default templates keep constantly evolving so it would be pointless to include t
 
 ## Hello world
 
-TODO
+First navigate into your event's "Admin / Manage Templates" -view create a page with name `index-contents`
+
+Then change the template contents to:
+    p
+      |Hello World  
+
+... Save and open event's index page in another tab and you should only see the main menu, text 'Hello World' and the footer. 
 
 ## Navigation example
 
