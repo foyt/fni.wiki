@@ -154,6 +154,7 @@ Default templates keep constantly evolving so it would be pointless to include t
 First navigate into your event's "Admin / Manage Templates" -view create a page with name `index-contents`
 
 Then change the template contents to:
+ 
     p
       |Hello World  
 
