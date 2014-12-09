@@ -164,9 +164,9 @@ To revert event's index back to default just delete the index-contents template 
 
 ## Navigation example
 
-Navigation is handled by `navigation` in common template. Default template may change over time so you should grab the latest version of the template directly from the GitHub repository ([https://raw.githubusercontent.com/foyt/fni/master/webapp/src/main/resources/jade/illusion/common.jade](https://raw.githubusercontent.com/foyt/fni/master/webapp/src/main/resources/jade/illusion/common.jade)) and start working with that.
+Navigation is handled by `navigation` in common template. Default template may change over time so you should grab the latest version of the template directly from the GitHub repository ([https://raw.githubusercontent.com/foyt/fni/master/webapp/src/main/resources/jade/illusion/common.jade](https://raw.githubusercontent.com/foyt/fni/master/webapp/src/main/resources/jade/illusion/common.jade)) and copy that into new template named 'common'.
 
-To change the navigation just change the template. E.g. add ,style="background: yellow" into the div(class="grid_16 tight") and voilà your navigation has hideous yellow background. Enjoy!
+After that to just change the navigation mixin, e.g. add ,style="background: yellow" into the div(class="grid_16 tight") and voilà your navigation has hideous yellow background. Enjoy!
 
     mixin navigation()
       div(class="grid_16 tight", style="background: yellow")
