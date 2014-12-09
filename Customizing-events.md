@@ -160,9 +160,16 @@ Then change the template contents to:
 
 ... Save and open event's index page in another tab and you should only see the main menu, text 'Hello World' and the footer. 
 
+To revert event's index back to default just delete the index-contents template from Manage Templates -view
+
 ## Navigation example
 
-TODO
+Navigation is handled by `navigation` in common template. Default template may change over time so you should grab the latest version of the template directly from the GitHub repository ([https://raw.githubusercontent.com/foyt/fni/master/webapp/src/main/resources/jade/illusion/common.jade](https://raw.githubusercontent.com/foyt/fni/master/webapp/src/main/resources/jade/illusion/common.jade)) and start working with that.
+
+To change the navigation just change the template. E.g. add ,style="background: yellow" into the div(class="grid_16 tight") and voilà your navigation has hideous yellow background. Enjoy!
+
+    mixin navigation()
+      div(class="grid_16 tight", style="background: yellow")
 
 ## Changing Colors
 
