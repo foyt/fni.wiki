@@ -153,7 +153,7 @@ Default templates keep constantly evolving so it would be pointless to include t
 
 CSS styles can be modified in the xxx-head -templates. just add new `style(type="text/css")` row and add the styles under the tag (indented by normal Jade rules) and they should appear on the page as inline styles.
 
-see [Styling example](styling-example)
+see [Styling example](#styling-example)
 
 # Examples
 
