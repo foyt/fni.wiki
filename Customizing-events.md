@@ -130,6 +130,8 @@ By default Illusion views use default templates for constructing views (see defa
 Default template names are
  
   * common (commonly used mixins)
+  * common-header (generic header mixin)
+  * common-navigation (generic navigation mixin)
   * index-contents (contents for index page)
   * index-head (styles and scripts for index page)
   * material-contents (contents for material pages)
@@ -146,6 +148,12 @@ Otherwise templates can be named freely.
 Default templates keep constantly evolving so it would be pointless to include them here but you can easily see them in the git repository:
 
 [https://github.com/foyt/fni/tree/master/webapp/src/main/resources/jade/illusion](https://github.com/foyt/fni/tree/master/webapp/src/main/resources/jade/illusion)
+
+## Changing styles
+
+CSS styles can be modified in the xxx-head -templates. just add new `style(type="text/css")` row and add the styles under the tag (indented by normal Jade rules) and they should appear on the page as inline styles.
+
+see Examples / Styling example
 
 # Examples
 
@@ -164,16 +172,19 @@ To revert event's index back to default just delete the index-contents template 
 
 ## Navigation example
 
-Navigation is handled by `navigation` in common template. Default template may change over time so you should grab the latest version of the template directly from the GitHub repository ([https://raw.githubusercontent.com/foyt/fni/master/webapp/src/main/resources/jade/illusion/common.jade](https://raw.githubusercontent.com/foyt/fni/master/webapp/src/main/resources/jade/illusion/common.jade)) and copy that into new template named 'common'.
+Navigation is handled by `common-navigation` -template. Default template may change over time so you should grab the latest version of the template directly from the GitHub repository ([https://raw.githubusercontent.com/foyt/fni/master/webapp/src/main/resources/jade/illusion/common-navigation.jade](https://raw.githubusercontent.com/foyt/fni/master/webapp/src/main/resources/jade/illusion/common-navigation.jade)) and copy that into new template named 'common-navigation'.
 
 After that to just change the navigation mixin, e.g. add ,style="background: yellow" into the div(class="grid_16 tight") and voilà your navigation has hideous yellow background. Enjoy!
 
     mixin navigation()
       div(class="grid_16 tight", style="background: yellow")
 
-## Changing Colors
+## Styling example 
 
-TODO
+    style(type="text/css")
+      .illusion-event-index-text {
+        color: red;
+      }
 
 ## Adding some scripts
 
