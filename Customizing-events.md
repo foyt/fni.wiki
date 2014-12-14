@@ -155,6 +155,14 @@ CSS styles can be modified in the xxx-head -templates. just add new `style(type=
 
 see [Styling example](#styling-example)
 
+## Adding scripts
+
+You can add script into your events. Scripts can be added by adding `script(type="text/javascript")` tag into xxx-head -templates (e.g. index-head).
+
+Both inline and external scripts can be added. Note that external scripts must be publicly available and the source should be stable and fast so it would not make the event unstable and/or slow (consider using public cdn services). You also should note that events contain some scripts (e.g. jquery) by default.
+
+see [Scripting example](#scripting-example)
+
 # Examples
 
 ## Hello world
@@ -190,9 +198,17 @@ For example if you'd like to change index page's text color to red you could do 
         color: red;
       }
 
-## Adding some scripts
+## Scripting example
 
-TODO
+Scripting is handled by adding script element into xxx-head -template (just like styling).
+
+For example if you'd like that your event would greet visitors by saying 'hello' in a alert box, you can 
+achieve this by adding following script into your head-index -template:
+
+    script(type="text/javascript")
+      $(document).ready(function() {
+        alert('hello');
+      });
 
 # Will there be support for any other templates?
 
