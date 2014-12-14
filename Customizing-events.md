@@ -181,6 +181,10 @@ After that to just change the navigation mixin, e.g. add ,style="background: yel
 
 ## Styling example 
 
+Styling is handled by adding style element into xxx-head -template (e.g. index-head). 
+
+For example if you'd like to change index page's text color to red you could do that by creating new template `index-head` into your event's templates with following content: 
+
     style(type="text/css")
       .illusion-event-index-text {
         color: red;
