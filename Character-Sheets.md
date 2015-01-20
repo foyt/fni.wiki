@@ -187,10 +187,12 @@ First let's add some html to create some content into our new shiny character sh
 
     <div class="life-story">
       <h2>Life Story</h2>
-      <textarea class="i-field"></textarea>
+      <textarea></textarea>
     </div>
     
-### Then some css to make it beautiful
+### Styles
+
+Then we add some css to make it beautiful.
 
     @import url(https://fonts.googleapis.com/css?family=Indie+Flower);
 
