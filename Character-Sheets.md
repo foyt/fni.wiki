@@ -58,7 +58,9 @@ Illusion provides a number of built-in features for character sheets.
 
 Most important of the built-in features for most of people is the able to persist data. 
 
-This is done by marking a field with css class `i-field` (see i-field example in examples section). So if you mark a input or textfield with i-field class Illusion assumes that the field is editable by user and should be automatically saved when edited.
+This is done by marking a field with css class `i-field` (see i-field example in examples section). So if you mark a input or textfield with i-field class Illusion assumes that the field is editable by user and should be automatically saved when edited. 
+
+Note that field also requires a name -attribute.
 
 ### Sum fields
 
@@ -108,10 +110,10 @@ Sum fields can be used to automatically sum values from other fields.
 
 Example:
 
-    <input type="number" id="intelligence" class="i-field"/>
-    <input type="number" id="wisdom" class="i-field"/>
-    <input type="number" id="spirituality" class="i-field"/>
-    <input type="number" id="mana" class="i-field i-field-sum" data-fields="#intelligence,#wisdom,#spirituality"/>
+    <input type="number" name="intelligence" class="i-field"/>
+    <input type="number" name="wisdom" class="i-field"/>
+    <input type="number" name="spirituality" class="i-field"/>
+    <input type="number" name="mana" class="i-field i-field-sum" data-fields="input[name='intelligence'],input[name='wisdom'],input[name='spirituality']"/>
 
 ### i-roll example
 
@@ -127,7 +129,7 @@ html:
     <a class="i-roll" 
         data-roll="2d20+{0}/2" 
         data-fields="input[name='property-intelligence'],input[name='property-senses']" 
-        href="javascript:void(null)">Heitä</a>
+        href="javascript:void(null)">Roll</a>
 
 script:
 
