@@ -144,6 +144,24 @@ Both inline and external scripts can be added. Note that external scripts must b
 
 see [Scripting example](#scripting-example)
 
+## Locales
+
+All templates receive a helper function 'locale'. Helper contains couple of different locale related methods:
+
+*locale.text* for outputting localized strings
+*locale.unformatted* for outputting locale strings as unformatted
+*locale.locale* for outputting current locale
+*locale.language* for outputting current language
+
+'''locale.text''' allows template developers to use locales defined in [[https://github.com/foyt/fni/tree/master/webapp/src/main/resources/fi/foyt/fni/external|https://github.com/foyt/fni/tree/master/webapp/src/main/resources/fi/foyt/fni/external]] bundles by calling  
+
+    locale.text('key') 
+
+e.g. 
+
+    p
+      = locale.text('illusion.login'))  
+
 # Examples
 
 ## Hello world
