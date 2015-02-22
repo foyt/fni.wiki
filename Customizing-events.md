@@ -153,7 +153,7 @@ All templates receive a helper function 'locale'. Helper contains couple of diff
 *locale.locale* for outputting current locale
 *locale.language* for outputting current language
 
-'''locale.text''' allows template developers to use locales defined in [[https://github.com/foyt/fni/tree/master/webapp/src/main/resources/fi/foyt/fni/external|https://github.com/foyt/fni/tree/master/webapp/src/main/resources/fi/foyt/fni/external]] bundles by calling  
+`locale.text` allows template developers to use locales defined in [[https://github.com/foyt/fni/tree/master/webapp/src/main/resources/fi/foyt/fni/external|https://github.com/foyt/fni/tree/master/webapp/src/main/resources/fi/foyt/fni/external]] bundles by calling  
 
     locale.text('key') 
 
