@@ -148,10 +148,10 @@ see [Scripting example](#scripting-example)
 
 All templates receive a helper function 'locale'. Helper contains couple of different locale related methods:
 
-*locale.text* for outputting localized strings
-*locale.unformatted* for outputting locale strings as unformatted
-*locale.locale* for outputting current locale
-*locale.language* for outputting current language
+`locale.text` for outputting localized strings
+`locale.unformatted` for outputting locale strings as unformatted
+`locale.locale` for outputting current locale
+`locale.language` for outputting current language
 
 `locale.text` allows template developers to use locales defined in [[https://github.com/foyt/fni/tree/master/webapp/src/main/resources/fi/foyt/fni/external|https://github.com/foyt/fni/tree/master/webapp/src/main/resources/fi/foyt/fni/external]] bundles by calling  
 
